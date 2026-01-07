@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ORIFACT — Conhecimento que vira ação</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #000;
+      color: #fff;
+    }
+
+    header {
+      padding: 20px 40px;
+      display: flex;
+      align-items: center;
+    }
+
+    .logo {
+      width: 50px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px;
+    }
+
+    h1, h2, h3 {
+      color: #fff;
+    }
+
+    .red {
+      color: #e10600;
+    }
+
+    .intro p {
+      font-size: 18px;
+      line-height: 1.6;
+      max-width: 700px;
+    }
+
+    .ebooks {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .ebook {
+      background-color: #111;
+      padding: 20px;
+      border: 1px solid #222;
+    }
+
+    .ebook h3 {
+      color: #e10600;
+    }
+
+    .ebook button {
+      background-color: #e10600;
+      color: #fff;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .ebook button:hover {
+      opacity: 0.85;
+    }
+
+    .section {
+      margin-top: 80px;
+    }
+
+    .testimonials p {
+      background-color: #111;
+      padding: 20px;
+      border-left: 4px solid #e10600;
+      margin-bottom: 20px;
+    }
+
+    .guarantee {
+      background-color: #111;
+      padding: 30px;
+      border: 1px solid #e10600;
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 14px;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- TOPO -->
+  <header>
+    <!-- Aqui entra o símbolo da ORIFACT -->
+    <img src="logo.png" alt="ORIFACT" class="logo">
+  </header>
+
+  <div class="container">
+
+    <!-- INTRO -->
+    <section class="intro">
+      <h1>Conhecimento que vira <span class="red">ação</span></h1>
+      <p>
+        A ORIFACT é uma loja online de produtos digitais educacionais criada para quem busca evolução pessoal
+        e financeira de forma prática. Aqui você encontra ebooks e guias objetivos sobre hábitos,
+        disciplina, mentalidade e organização financeira, pensados para aplicação real no dia a dia.
+      </p>
+    </section>
+
+    <!-- EBOOKS -->
+    <section class="section">
+      <h2>Nossos <span class="red">Ebooks</span></h2>
+
+      <div class="ebooks">
+        <div class="ebook">
+          <h3>Fim da Procrastinação</h3>
+          <p>Guia prático para criar disciplina e executar sem desculpas.</p>
+          <button>Comprar</button>
+        </div>
+
+        <div class="ebook">
+          <h3>Hábitos que Constroem Progresso</h3>
+          <p>Método simples para criar hábitos sólidos e sustentáveis.</p>
+          <button>Comprar</button>
+        </div>
+
+        <div class="ebook">
+          <h3>Organização Financeira Básica</h3>
+          <p>Controle seu dinheiro e pare de viver no automático.</p>
+          <button>Comprar</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROVA SOCIAL -->
+    <section class="section testimonials">
+      <h2>Resultados <span class="red">reais</span></h2>
+
+      <p>“Comecei aplicando um ebook da ORIFACT e em poucas semanas já tinha mais disciplina e clareza.”</p>
+      <p>“Não é motivação vazia. É direto, simples e funciona.”</p>
+      <p>“Finalmente parei de procrastinar e organizar minha rotina.”</p>
+    </section>
+
+    <!-- GARANTIA -->
+    <section class="guarantee">
+      <h2>Garantia de <span class="red">7 dias</span></h2>
+      <p>Se você não gostar do conteúdo, devolvemos seu dinheiro. Sem perguntas.</p>
+    </section>
+
+  </div>
+
+  <footer>
+    © ORIFACT — Todos os direitos reservados
+  </footer>
+
+</body>
+</html>
